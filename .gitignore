@@ -5,3 +5,4 @@ data/*.csv.gz
 .ipynb_checkpoints/
 __pycache__/
 .DS_Store
+notebooks/advanced/
