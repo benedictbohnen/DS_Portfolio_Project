@@ -6,3 +6,6 @@ data/*.csv.gz
 __pycache__/
 .DS_Store
 notebooks/advanced/
+notebooks/germany/
+notebooks/old/
+tables_and_figures/
